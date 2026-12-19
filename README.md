@@ -7,7 +7,7 @@ You can click the Preview link to take a look at your changes.
 <h3 align="center">AI/ML Developer & Technology Enthusiast</h3>
 
 <p align="center">
-  <a href="https://dipanshusingh.onrender.com/" target="_blank">
+  <a href="https://dipanshusingh.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
