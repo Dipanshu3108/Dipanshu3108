@@ -19,7 +19,6 @@ You can click the Preview link to take a look at your changes.
 - 🌱 Developing AI to make my life easy
 - 💻 Passionate about creating innovative solutions
 - 📫 How to reach me: **dipanshu3108@gmail.com**
-- 🌐 Portfolio: [dipanshu-dev.vercel.app](https://dipanshu-dev.vercel.app/)
 
 ## 🔗 Connect with me:
 
